@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Me dá um Download</string>
+    <string name="a11y_summary">Avisa quando você copia um link e sugere o download</string>
+    <string name="a11y_description">Avisa quando você copia um link de vídeo, foto ou música e sugere o download.\n\nO serviço só reage a toques em botões de copiar e a avisos de link copiado. Ele lê a área de transferência por um instante, ignora qualquer texto que não seja link e nada sai do seu celular.</string>
+</resources>

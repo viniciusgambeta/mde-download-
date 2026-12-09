@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static version of src/renderer/assets/mascote.svg (hooded goose), animations dropped.
+     SVG bounding-box gradients are converted to absolute coordinates. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="150dp"
+    android:viewportWidth="320"
+    android:viewportHeight="300">
+
+    <path
+        android:fillAlpha="0.12"
+        android:fillColor="#75617E"
+        android:pathData="M95,258a65,5 0,1 0,130 0a65,5 0,1 0,-130 0Z" />
+
+    <!-- hood, back -->
+    <path android:pathData="M54 197C57 137 84 73 137 47Q160 35 185 48C238 75 262 139 266 198Q270 246 231 245H92Q51 247 54 197Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="38" android:endX="266" android:endY="216">
+                <item android:offset="0" android:color="#FF514063" />
+                <item android:offset="1" android:color="#FF4B355F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- hood lining -->
+    <path android:pathData="M62 218Q78 135 158 128Q240 132 259 219Q256 247 229 245H92Q70 246 62 218Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="62" android:startY="128" android:endX="259" android:endY="211">
+                <item android:offset="0" android:color="#FF261F30" />
+                <item android:offset="1" android:color="#FF3B2C4C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <group android:name="face">
+        <clip-path android:pathData="M73 241Q68 211 88 180Q113 144 160 143Q207 146 232 185Q253 220 250 242V280H73Z" />
+        <!-- head -->
+        <path android:pathData="M123,84H197A42,42 0,0 1,239 126V202A42,42 0,0 1,197 244H123A42,42 0,0 1,81 202V126A42,42 0,0 1,123 84Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="81" android:startY="84" android:endX="192" android:endY="244">
+                    <item android:offset="0" android:color="#FFFFF1DA" />
+                    <item android:offset="1" android:color="#FFFCE9CD" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- bill -->
+        <path android:pathData="M150 173Q160 168 170 175C179 190 192 197 211 206Q221 212 216 221Q212 226 202 227C188 227 181 234 161 234C140 234 135 229 119 227Q105 227 104 216Q102 208 114 203C131 195 143 186 150 173Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="103" android:startY="168" android:endX="156" android:endY="234">
+                    <item android:offset="0" android:color="#FFFFA400" />
+                    <item android:offset="0.72" android:color="#FFFF9D00" />
+                    <item android:offset="1" android:color="#FFFA8C00" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <group android:pivotX="148" android:pivotY="191" android:rotation="25">
+            <path android:fillColor="#BD4810" android:pathData="M146,191a2,3.1 0,1 0,4 0a2,3.1 0,1 0,-4 0Z" />
+        </group>
+        <group android:pivotX="167" android:pivotY="191" android:rotation="-25">
+            <path android:fillColor="#BD4810" android:pathData="M165,191a2,3.1 0,1 0,4 0a2,3.1 0,1 0,-4 0Z" />
+        </group>
+        <path android:fillColor="#E35709" android:pathData="M120 222Q160 207 199 222Q160 216 120 222Z" />
+        <!-- sunglasses -->
+        <path
+            android:pathData="M80 144Q117 138 143 146Q160 153 177 146Q207 137 240 144L240 155Q239 158 235 158L232 171C229 186 220 192 206 192C184 192 177 184 170 167L167 160Q160 155 155 160L150 172C143 187 133 193 113 192C99 192 89 188 87 171L85 160Q80 158 80 155Z"
+            android:strokeWidth="0.55"
+            android:strokeColor="#10171B">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="80" android:startY="138" android:endX="240" android:endY="193">
+                    <item android:offset="0" android:color="#FF151C21" />
+                    <item android:offset="1" android:color="#FF0C1118" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:fillAlpha="0.76" android:fillColor="#8E9090" android:pathData="M101 150q1-1 4-1q2 0 1 2l-7 13q-3 5-4 2q-1-2 1-6Z" />
+        <path android:fillAlpha="0.76" android:fillColor="#8E9090" android:pathData="M109 150q1-1 3-1q2 0 1 2l-12 25q-1 2-2 0q-2-2 0-6Z" />
+    </group>
+
+    <!-- hood, front -->
+    <path android:pathData="M54 197C57 137 84 73 137 47Q160 35 185 48C238 75 262 139 266 198Q269 229 250 242C259 216 244 179 228 162Q201 132 160 132Q113 132 86 167C68 190 60 219 73 241Q50 232 54 197Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="38" android:endX="266" android:endY="216">
+                <item android:offset="0" android:color="#FF514063" />
+                <item android:offset="1" android:color="#FF4B355F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#433052" android:pathData="M73 241C63 218 72 184 93 163Q120 131 159 131Q202 130 231 164C246 184 258 219 250 242Q253 220 232 185Q207 146 160 143Q113 144 88 180Q68 211 73 241Z" />
+</vector>
